@@ -1,5 +1,7 @@
 # Arabic Text Cleaner | منظّف النص العربي
 
+[![CI](https://github.com/DarkSoul-96/arabic-text-cleaner/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/arabic-text-cleaner/actions/workflows/ci.yml)
+
 A tiny, dependency-free Python tool for cleaning and normalizing Arabic text:
 removing diacritics (tashkeel) and tatweel, converting Arabic digits to Western
 digits, normalizing common letter variants, and collapsing extra whitespace.
